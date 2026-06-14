@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+
+Disallow: /admin
+Disallow: /panel
+Disallow: /profil
+Disallow: /deneme/
+Disallow: /quiz/
+Disallow: /yanlislar
+Disallow: /api/
+
+Sitemap: https://medborgarskaptr.se/sitemap.xml

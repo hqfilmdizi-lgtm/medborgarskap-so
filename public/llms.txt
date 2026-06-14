@@ -1,0 +1,35 @@
+# MedborgarskapTR
+
+> İsveç vatandaşlık sınavına (samhällskunskap / medborgarskapsprovet) Türkçe hazırlık platformu. Sverige i fokus temelli İsveççe sorular, UHR sesi, Türkçe açıklamalar ve deneme sınavları.
+
+MedborgarskapTR, 2026'da zorunlu hâle gelen İsveç vatandaşlık sınavına hazırlananlar için Türkçe içerik sunar. 13 bölümlük resmi müfredat özetleri, anahtar terimler, İsveççe sorular ve tam sınav simülasyonları içerir. Platform resmi bir kurum değildir; hazırlık amaçlıdır.
+
+## Pages
+
+- [Ana sayfa](/): Platform tanıtımı, paketler, SSS ve ücretsiz deneme.
+- [Nasıl Çalışır](/nasil-calisir): Çalışma yönteminin 4 adımda açıklaması.
+- [Paketler ve Fiyatlar](/paketler): 7 gün, 1 ay, 3 ay ve 1 yıllık abonelik seçenekleri.
+- [Ücretsiz Dene](/ucretsiz-dene): 15 soruluk ücretsiz deneme — hesap gerekmez.
+- [SSS](/sss): Sınav ve platform hakkında sıkça sorulan sorular.
+- [Rehberler](/rehber): 2026 kuralları, muafiyet, Sverige i fokus, sınav tarihleri.
+
+## Bölümler (Sverige i fokus)
+
+- [Demokrati](/bolum/demokrati): İsveç demokrasisi ve siyasi sistemi.
+- [Historia](/bolum/historia): İsveç tarihi — Vikinglerden günümüze.
+- [Kultur](/bolum/kultur): Kültür, gelenekler ve sosyal normlar.
+- [Välfärd](/bolum/valfard): Refah devleti, sağlık ve sosyal güvenlik.
+- [Arbete](/bolum/arbete): İş hayatı ve işçi hakları.
+- [Klimat](/bolum/klimat): İklim, çevre ve sürdürülebilirlik.
+- [Rättigheter](/bolum/rattigheter): Haklar, özgürlükler ve eşitlik.
+- [Religion](/bolum/religion): Din, kilise ve devlet ilişkisi.
+- [Media](/bolum/media): Medya özgürlüğü ve bilgi kaynakları.
+- [Geografi](/bolum/geografi): İsveç coğrafyası.
+- [EU](/bolum/eu): Avrupa Birliği ve İsveç.
+- [Vardag](/bolum/vardag): Günlük yaşam ve toplumsal kurallar.
+- [Lagar](/bolum/lagar): Yasalar ve hukuk sistemi.
+
+## Optional
+
+- [Kullanım Koşulları](/kosullar)
+- [Gizlilik Politikası](/gizlilik)
